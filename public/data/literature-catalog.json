@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "ven_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-19: studi regionali o locali con collegamento territoriale esplicito al Veneto (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
+  "selection_note": "Selezione curata il 2026-11-19 e integrata l'11 dicembre 2026 con PMID 43106727 (solo conteggi di isolati da metadati NCBI BioSample, non tassi di resistenza regionali): studi regionali o locali con collegamento territoriale esplicito al Veneto (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
   "records": [
     {
       "id": "pubmed_41274603",
@@ -86,6 +86,18 @@
       "pmid": "43004478",
       "doi": "10.1186/s40793-026-00940-5",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43004478/"
+    },
+    {
+      "id": "pubmed_43106727",
+      "year": 2026,
+      "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+      "authors": "Massacci FR et al.",
+      "journal": "Transbound Emerg Dis",
+      "scope": "veterinary_amr",
+      "geographic_link": "Veneto (12 isolati di S. suis sierotipo 9 da suini con streptococcosi, 2002-2023, di cui 8 ST123). Scala: regione. Solo conteggi di isolati, non tassi o prevalenze di resistenza regionali: i tassi del paper sono nazionali (Italia vs Spagna) e non sono disaggregati per regione. La provenienza regionale deriva dai metadati NCBI BioSample (campo geo_loc_name) dei 164 genomi citati nella Data Availability, su 85 isolati italiani e 81 spagnoli dichiarati nel testo; 14 isolati italiani non hanno regione dichiarata e 2 isolati italiani del paper non compaiono nell'elenco di accession.",
+      "pmid": "43106727",
+      "doi": "10.1155/tbed/1408627",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106727/"
     },
     {
       "id": "pubmed_39847160",
