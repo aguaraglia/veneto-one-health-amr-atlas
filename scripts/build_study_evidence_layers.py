@@ -61,7 +61,8 @@ ORGANISM = {
     "pubmed_40723986": "antimicrobici in medicina interna", "pubmed_41274603": "K. pneumoniae ST395, OXA-48, capsula K2",
     "pubmed_41534477": "Streptococcus pneumoniae", "pubmed_41619834": "Enterococcus faecium",
     "pubmed_42650717": "conoscenze e pratiche su AMR del personale", "pubmed_42964188": "organismi multiresistenti (colonizzazione rettale)",
-    "pubmed_43004478": "geni di resistenza su microplastiche", "pubmed_21827661": "Enterobacteriaceae, aac(6')-Ib-cr",
+    "pubmed_43004478": "geni di resistenza su microplastiche", "pubmed_43106727": "S. suis sierotipo 9 (suini): 12 isolati, di cui 8 ST123 (conteggio, non tasso)",
+    "pubmed_21827661": "Enterobacteriaceae, aac(6')-Ib-cr",
     "pubmed_26116560": "K. pneumoniae KPC, resistenza a colistina", "pubmed_42655155": "governance AMS/IPC (Delphi)",
 }
 
@@ -148,9 +149,11 @@ def main():
         "Cani e gatti di rifugi e colonie in cinque province venete (più Trento e Bolzano, fuori mappa). Nessun rifugio è localizzato.")
     add("environment", P("38433960", "43004478"), laguna, "Laguna di Venezia", "area nominata",
         "Laguna di Venezia nominata nell'abstract o nel testo integrale (sedimenti lagunari; microplastiche davanti a Pellestrina e acqua lagunare). Poligono OpenStreetMap, ODbL.")
-    add("regional", P("27301585", "39316397", "40269796", "30028474", "41534477", "38791647", "40005771", "42655155"),
+    # PMID 43106727 does not name Veneto in the text (Italy vs Spain). The
+    # regional count is BioSample geo_loc_name, not a resistance rate.
+    add("regional", P("27301585", "39316397", "40269796", "30028474", "41534477", "38791647", "40005771", "42655155", "43106727"),
         region, "Veneto", "regione",
-        "Gli autori dichiarano il Veneto, più ospedali o aziende non nominati, o una rete regionale. Il contorno regionale non è un punto di misura.")
+        "Il contorno regionale non è un punto di misura. Gli studi in cui gli autori dichiarano il Veneto usano questa scala (ospedali o aziende non nominati, o una rete regionale). Eccezione PMID 43106727: i tassi di resistenza del paper sono nazionali (Italia vs Spagna) e non sono una prevalenza regionale; in atlante entra solo il conteggio di 12 isolati di S. suis sierotipo 9 da suini in Veneto (2002-2023), di cui 8 ST123, ricavato dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability. 14 isolati italiani non hanno regione dichiarata.")
 
     if set(placed) != set(by_id):
         raise SystemExit(f"Copertura incompleta. Mancanti: {sorted(set(by_id)-set(placed))}. Extra: {sorted(set(placed)-set(by_id))}")
