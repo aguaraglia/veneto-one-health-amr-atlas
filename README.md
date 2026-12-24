@@ -7,13 +7,16 @@ Sito pubblico: <https://aguaraglia.github.io/veneto-one-health-amr-atlas/>
 
 ## Stato
 
-Letteratura scientifica del 19 novembre 2026: 46 studi con collegamento
-territoriale esplicito al Veneto, in sei layer (AMR umana, veterinaria,
-alimentare, ambientale, fauna selvatica, studi a scala regionale). I layer
-alimentare e fauna selvatica sono vuoti: l'area senza segnaposto è nessuna
-evidenza pubblicata, non resistenza zero. Ogni popup cita lo studio e il DOI
-(o il record PubMed se il DOI non è assegnato) e ricorda che il segnaposto è
-il luogo dello studio, non una prevalenza.
+Letteratura scientifica: 47 studi con collegamento territoriale esplicito al
+Veneto, in sei layer (AMR umana, veterinaria, alimentare, ambientale, fauna
+selvatica, studi a scala regionale). La selezione di base è del 19 novembre
+2026; l'11 dicembre 2026 è stato aggiunto PMID 43106727 (Massacci et al.,
+Streptococcus suis sierotipo 9 nei suini) solo come conteggio di isolati
+veneti da metadati NCBI BioSample, non come tasso di resistenza regionale.
+I layer alimentare e fauna selvatica sono vuoti: l'area senza segnaposto è
+nessuna evidenza pubblicata, non resistenza zero. Ogni popup cita lo studio
+e il DOI (o il record PubMed se il DOI non è assegnato) e ricorda che il
+segnaposto è il luogo dello studio, non una prevalenza.
 
 Fonti istituzionali pubbliche: AR-ISS 2024 e AIFA Open Data 2024
 (antibatterici J01, CC BY 4.0). Confini ISTAT 2026 (560 comuni, 7 province,
@@ -22,7 +25,7 @@ regionale AIFA sui consumi, la sintesi di prevalenza puntuale 2022, il
 cruscotto MIC IZSVe e i report ReSolVe/ULSS sono esclusi per assenza di
 licenza di riuso: vedi `metadata/EXCLUDED_SOURCES.md`.
 
-Il conteggio in homepage legge `public/data/literature-catalog.json` (46).
+Il conteggio in homepage legge `public/data/literature-catalog.json` (47).
 
 ## Pagine
 
